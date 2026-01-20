@@ -17,3 +17,8 @@ security practices, and release management.
 
 ## Target Audience
 Engineers preparing for DevOps, SRE, and Backend roles.
+
+
+## Branching Strategy
+This repository follows a modified GitFlow approach using main, develop,
+feature, and hotfix branches.
